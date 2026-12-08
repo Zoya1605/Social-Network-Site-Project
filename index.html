@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Connect - Social Networking Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+    <h2 onclick="showPage('home')">Connect</h2>
+
+    <input type="text" id="searchInput"
+    placeholder="Search users, posts, groups">
+
+    <button onclick="searchContent()">Search</button>
+
+    <a href="#" onclick="showPage('home')">Home</a>
+    <a href="#" onclick="showPage('profile')">Profile</a>
+    <a href="#" onclick="showPage('friends')">Friends</a>
+    <a href="#" onclick="showPage('messages')">Messages</a>
+    <a href="#" onclick="showPage('notifications')">Notifications</a>
+
+    <button onclick="logout()">Logout</button>
+
+</nav>
+
+
+<!-- HOME PAGE -->
+<section id="home" class="page">
+
+    <h2>Welcome to Connect</h2>
+
+    <!-- Banner -->
+    <div class="banner">
+        <h2>Connect With Friends</h2>
+        <p>Share your moments and stay connected!</p>
+    </div>
+
+    <!-- Create Post -->
+    <div class="create-post">
+
+        <h2>Create a Post</h2>
+
+        <textarea id="postInput"
+        placeholder="What's on your mind?"></textarea>
+
+        <br><br>
+
+        <input type="file" id="postMedia"
+        accept="image/*,video/*">
+
+        <button onclick="createPost()">Post</button>
+
+    </div>
+
+    <!-- News Feed -->
+    <div class="feed">
+
+        <h2>News Feed</h2>
+
+        <div id="postsContainer"></div>
+
+    </div>
+
+    <!-- Trending Topics -->
+    <div class="trending">
+
+        <h2>Trending Topics</h2>
+
+        <p>#Technology</p>
+        <p>#Fitness</p>
+        <p>#Travel</p>
+        <p>#Photography</p>
+
+    </div>
+
+</section>
+
+
+<!-- PROFILE PAGE -->
+<section id="profile" class="page" style="display:none;">
+
+    <h2>My Profile</h2>
+
+    <div class="profile">
+
+        <div class="cover">
+            <h2 id="profileName">John</h2>
+        </div>
+
+        <img id="profilePic"
+        src="https://placehold.co/100x100"
+        width="100" height="100">
+
+        <p id="profileBio">Welcome to my profile!</p>
+
+        <button onclick="editProfile()">Edit Profile</button>
+
+        <h3>My Posts</h3>
+
+        <div id="profilePosts"></div>
+
+    </div>
+
+</section>
+
+
+<!-- FRIENDS PAGE -->
+<section id="friends" class="page" style="display:none;">
+
+    <h2>My Friends</h2>
+
+    <div id="friendsList">
+
+        <p>Rahul Sharma</p>
+        <p>Priya Patel</p>
+        <p>Amit Kumar</p>
+
+    </div>
+
+    <button onclick="addFriend()">Add Friend</button>
+
+</section>
+
+
+<!-- MESSAGES PAGE -->
+<section id="messages" class="page" style="display:none;">
+
+    <h2>Messages</h2>
+
+    <h3>Conversations</h3>
+
+    <div id="conversationList">
+        <p onclick="selectChat('Rahul')">Rahul</p>
+        <p onclick="selectChat('Priya')">Priya</p>
+        <p onclick="selectChat('Group Chat')">Group Chat</p>
+    </div>
+
+    <h3 id="chatName">Select a conversation</h3>
+
+    <div id="messageContainer"></div>
+
+    <input type="text" id="messageInput"
+    placeholder="Write a message">
+
+    <button onclick="sendMessage()">Send</button>
+
+</section>
+
+
+<!-- NOTIFICATIONS PAGE -->
+<section id="notifications" class="page"
+style="display:none;">
+
+    <h2>Notifications</h2>
+
+    <div id="notificationList">
+
+        <p>Zoya liked your post.</p>
+        <p>Aiman commented on your post.</p>
+        <p>Jiya sent you a friend request.</p>
+        <p>You received a new message.</p>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <p>About Us | Privacy Policy | Terms of Service | Contact Us</p>
+
+    <p>Follow us:</p>
+
+    <a href="https://www.instagram.com/">Instagram</a>
+    <a href="https://www.facebook.com/">Facebook</a>
+    <a href="https://www.youtube.com/">YouTube</a>
+
+    <p>Copyright 2026 Connect</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

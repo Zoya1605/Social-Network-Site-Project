@@ -1,0 +1,163 @@
+
+/* BODY */
+body {
+    font-family: Arial;
+    background-color: lightgray;
+    margin: 0;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: blue;
+    color: white;
+    padding: 15px;
+}
+
+.navbar h2 {
+    display: inline;
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+}
+
+.navbar input {
+    padding: 8px;
+    width: 160px;
+}
+
+/* BUTTONS */
+button {
+    background-color: blue;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+    margin: 5px;
+}
+
+/* ALL PAGES */
+.page {
+    background-color: white;
+    width: 85%;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid gray;
+}
+
+/* BANNER */
+.banner {
+    background-color: lightblue;
+    padding: 25px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* CREATE POST */
+.create-post {
+    background-color: white;
+    padding: 15px;
+    border: 1px solid gray;
+    margin-bottom: 20px;
+}
+
+textarea {
+    width: 95%;
+    height: 70px;
+    padding: 10px;
+}
+
+/* POSTS */
+.post {
+    background-color: lightgray;
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid gray;
+}
+
+.post img {
+    max-width: 200px;
+}
+
+.post video {
+    max-width: 250px;
+}
+
+.post button {
+    background-color: gray;
+}
+
+/* TRENDING */
+.trending {
+    background-color: lightblue;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* PROFILE */
+.profile {
+    padding: 15px;
+}
+
+.cover {
+    background-color: skyblue;
+    padding: 30px;
+    text-align: center;
+}
+
+#profilePic {
+    border-radius: 50%;
+    margin-top: 10px;
+}
+
+/* FRIENDS */
+#friendsList {
+    padding: 10px;
+    background-color: lightgray;
+}
+
+/* MESSAGES */
+#conversationList {
+    background-color: lightgray;
+    padding: 10px;
+}
+
+#conversationList p {
+    cursor: pointer;
+}
+
+#messageContainer {
+    background-color: lightgray;
+    padding: 15px;
+    min-height: 100px;
+    margin: 10px 0;
+}
+
+.message {
+    background-color: white;
+    padding: 8px;
+    margin: 5px;
+}
+
+/* NOTIFICATIONS */
+#notificationList p {
+    background-color: lightgray;
+    padding: 12px;
+}
+
+/* FOOTER */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: lightblue;
+    margin: 10px;
+}
